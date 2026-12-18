@@ -1,1 +1,52 @@
 
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ANARE AI COMPANY</title>
+<style>
+body{font-family:Arial;background:#101827;color:white;margin:0;padding:20px}
+header{background:#172b46;padding:20px;border-radius:15px;text-align:center}
+.card{background:#1e293b;padding:16px;margin:12px 0;border-radius:12px}
+button{background:#16a34a;color:white;border:0;padding:12px;border-radius:8px;width:100%;margin-top:8px}
+textarea{width:95%;padding:12px;border-radius:8px;margin-top:8px}
+</style>
+</head>
+<body>
+<header>
+<h1>ANARE AI COMPANY</h1>
+<p>Perusahaan AI Digital</p>
+</header>
+<div class="card"><h2>CEO Dashboard</h2><p>CEO memegang kendali penuh.</p></div>
+<div class="card"><h3>Abdul — Pembuat Ide</h3><p>Menyusun ide bisnis.</p></div>
+<div class="card"><h3>Ahmad — Peneliti</h3><p>Menganalisis informasi.</p></div>
+<div class="card"><h3>Karyawan AI 3 — Pelaksana</h3><p>Menyusun rencana kerja.</p></div>
+<div class="card"><h3>Karyawan AI 4 — Pemeriksa</h3><p>Memeriksa kualitas pekerjaan.</p></div>
+<div class="card">
+<h2>Ruang Kerja CEO</h2>
+<textarea id="task" placeholder="Tulis perintah..."></textarea>
+<button onclick="submitTask()">Kirim Tugas</button>
+<p id="approval">Belum ada tugas.</p>
+<button onclick="approve()">SETUJUI CEO</button>
+<button onclick="reject()" style="background:#dc2626">TOLAK</button>
+</div>
+<script>
+let task="";
+function submitTask(){
+task=document.getElementById("task").value.trim();
+if(!task){alert("Tulis tugas dahulu");return;}
+document.getElementById("approval").innerText="Menunggu persetujuan CEO: "+task;
+}
+function approve(){
+if(!task){alert("Belum ada tugas");return;}
+document.getElementById("approval").innerText="Tugas disetujui CEO.";
+}
+function reject(){
+if(!task){alert("Belum ada tugas");return;}
+document.getElementById("approval").innerText="Tugas ditolak CEO.";
+}
+</script>
+</body>
+  </html>
+
